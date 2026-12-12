@@ -1,0 +1,6 @@
+data/
+__pycache__/
+*.xlsx
+positions.csv
+nifty50.csv
+.env
